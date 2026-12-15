@@ -1,0 +1,21 @@
+HTRU2: 16259 noise, 1639 pulsar candidates, p = 8
+
+A. contamination test (m = 200, 199 permutations, 500 replications)
+  pi = 0.00: exact 0.040  design 0.052  iid 0.058  iid2 0.054  iid4 0.048
+  pi = 0.05: exact 0.232  design 0.216  iid 0.232  iid2 0.224  iid4 0.234
+  pi = 0.10: exact 0.804  design 0.748  iid 0.714  iid2 0.724  iid4 0.744
+  pi = 0.15: exact 0.990  design 0.978  iid 0.960  iid2 0.966  iid4 0.980
+  pi = 0.20: exact 1.000  design 1.000  iid 0.992  iid2 1.000  iid4 1.000
+
+   design share at pi = 0.15
+  design: design share 0.057
+  iid: design share 0.356
+
+B. distance between the classes, full data
+  exact energy distance 5.072756 (5.0 s)
+  energy n =  8: rel. RMSE design 0.0834, iid 0.3227, variance ratio 14.99
+  sw2    n =  8: rel. RMSE design 0.0250, iid 0.4209, variance ratio 366.21
+  energy n = 16: rel. RMSE design 0.0511, iid 0.2029, variance ratio 15.75
+  sw2    n = 16: rel. RMSE design 0.0131, iid 0.2836, variance ratio 506.54
+  energy n = 32: rel. RMSE design 0.0258, iid 0.1578, variance ratio 37.48
+  sw2    n = 32: rel. RMSE design 0.0101, iid 0.2042, variance ratio 1115.82

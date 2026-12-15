@@ -1,0 +1,38 @@
+p = 20, m = 250 per group, 199 permutations, alpha = 0.05, 500 replications
+  calibrating the alternative so the exact test sits near power 0.80
+    calibrate c=0.500 -> exact power 0.207
+    calibrate c=0.725 -> exact power 0.993
+    calibrate c=0.613 -> exact power 0.593
+    calibrate c=0.669 -> exact power 0.887
+    calibrate c=0.641 -> exact power 0.753
+    calibrate c=0.655 -> exact power 0.840
+  using c = 0.6477
+
+  size check (c = 0): exact test rejects 0.054 at alpha 0.05
+  exact test: power 0.794, 71.4 ms/test
+
+  n =    5  design   power 0.272    29.9 ms/test   (theory Var gain 1.23)
+  n =    5  iid      power 0.252    32.7 ms/test
+           size at c = 0: 0.043
+  n =   10  design   power 0.478   117.5 ms/test   (theory Var gain 1.72)
+  n =   10  iid      power 0.366   125.5 ms/test
+           size at c = 0: 0.053
+  n =   20  design   power 0.670   232.6 ms/test   (theory Var gain 8.43)
+  n =   20  iid      power 0.486   117.3 ms/test
+           size at c = 0: 0.020
+  n =   40  design   power 0.744   605.5 ms/test   (theory Var gain 9.03)
+  n =   40  iid      power 0.592   797.2 ms/test
+           size at c = 0: 0.050
+  n =   80  design   power 0.750   471.4 ms/test   (theory Var gain 10.17)
+  n =   80  iid      power 0.698   570.9 ms/test
+           size at c = 0: 0.043
+  n =  160  design   power 0.750  1162.2 ms/test   (theory Var gain 12.81)
+  n =  160  iid      power 0.738   905.3 ms/test
+           size at c = 0: 0.033
+
+  directions needed for 95% of the exact test's power:
+    certified design : nan
+    i.i.d. directions: nan
+    ratio            : nan   (variance theory predicts 8.43)
+
+  wrote results/power_table.csv, results/power_summary.csv, paper/figs/power_vs_n.pdf

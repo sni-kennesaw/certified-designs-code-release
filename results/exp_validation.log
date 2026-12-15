@@ -1,0 +1,17 @@
+tandem queue: J = 10 stations, lambda = 1.0, mu = 1.25 (rho = 0.80)
+m = 200 vectors per group, 199 permutations, alpha = 0.05, 300 replications
+
+  eps = 0.00:  exact 0.060  design 0.067  iid 0.043  iid x2 0.043  iid x4 0.043  iid x8 0.047
+  eps = 0.03:  exact 0.123  design 0.113  iid 0.123  iid x2 0.110  iid x4 0.127  iid x8 0.103
+  eps = 0.06:  exact 0.433  design 0.390  iid 0.300  iid x2 0.347  iid x4 0.357  iid x8 0.380
+  eps = 0.09:  exact 0.743  design 0.717  iid 0.613  iid x2 0.613  iid x4 0.697  iid x8 0.697
+  eps = 0.12:  exact 0.970  design 0.927  iid 0.810  iid x2 0.867  iid x4 0.917  iid x8 0.933
+  eps = 0.16:  exact 1.000  design 1.000  iid 0.967  iid x2 0.983  iid x4 0.997  iid x8 1.000
+
+  cost of one permutation test as the sample grows (199 permutations):
+     m/group   exact (ms)   design (ms)   speed-up
+         200           17          13.3       1.3x
+        1000         1339         238.0       5.6x
+        4000        39042        1201.7      32.5x
+
+wrote results/validation_table.csv, results/validation_cost.csv, results/figures/validation_power.pdf

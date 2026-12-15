@@ -1,0 +1,30 @@
+budget per entry: 40 seeds x 8 restarts x 4000 iterations, plus descent from the stored design
+    seed   0: K = 13.348525267
+    seed   4: K = 13.348525256
+    seed   5: K = 13.348525251
+    seed  10: K = 13.348525241
+    seed  11: K = 13.348525235
+    seed  27: K = 13.348525219
+p=  3 n=  8 K 13.348534446 -> 13.348525219  var_ratio 1.1598 -> 1.1591
+p=  3 n= 16 K 58.674801671 -> 58.674801289  var_ratio 1.0110 -> 1.0110
+    seed   0: K = 1002.670931882
+    seed   1: K = 1002.670922287
+    seed   2: K = 1002.670896387
+    seed   4: K = 1002.670871725
+    seed   5: K = 1002.670855720
+    seed  10: K = 1002.670760402
+p=  3 n= 64 K 1002.671200384 -> 1002.670760402  var_ratio 1.2124 -> 1.0948
+    seed   2: K = 5.016639483
+p=  4 n=  6 K 5.016640303 -> 5.016639483  var_ratio 1.0391 -> 1.0391
+    seed   2: K = 563.243866913
+    seed   3: K = 563.243783849
+    seed   4: K = 563.243677362
+    seed  37: K = 563.243663752
+p=  5 n= 64 K 563.244518958 -> 563.243663752  var_ratio 1.1115 -> 1.0901
+    seed   1: K = 267.796831266
+    seed  34: K = 267.796595619
+p= 10 n= 64 K 267.799705699 -> 267.796595619  var_ratio 1.0987 -> 1.0621
+
+99 entries, 35 certified globally optimal, 12.9 min
+certified variance ratio: median 1.0090, worst 1.1591 at (n, p) = (8, 3)
+relative energy gap:      median 1.03e-05, worst 2.79e-04

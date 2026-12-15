@@ -1,0 +1,10 @@
+HTRU2: 16259 noise, 1639 pulsar candidates, p = 8
+
+B. distance between the classes, full data (study A skipped)
+  exact energy distance 5.072756 (4.8 s)
+  energy n =  8: rel. RMSE design 0.0834, iid 0.3227; rel. SD design 0.0834, iid 0.3230, coupled nan; variance ratio 14.99
+  sw2    n =  8: rel. RMSE design 0.0217, iid 0.4165; rel. SD design 0.0218, iid 0.4163, coupled nan; variance ratio 366.21
+  energy n = 16: rel. RMSE design 0.0511, iid 0.2029; rel. SD design 0.0512, iid 0.2031, coupled 0.0597; variance ratio 15.75
+  sw2    n = 16: rel. RMSE design 0.0126, iid 0.2846; rel. SD design 0.0127, iid 0.2849, coupled 0.0145; variance ratio 506.54
+  energy n = 32: rel. RMSE design 0.0258, iid 0.1578; rel. SD design 0.0258, iid 0.1578, coupled 0.0411; variance ratio 37.48
+  sw2    n = 32: rel. RMSE design 0.0061, iid 0.2030; rel. SD design 0.0061, iid 0.2026, coupled 0.0114; variance ratio 1115.82

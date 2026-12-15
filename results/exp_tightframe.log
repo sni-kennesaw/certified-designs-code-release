@@ -1,0 +1,14 @@
+The energy minimiser is not always a tight frame
+  25 restarts of 12000 steps, seed 0
+
+    (n,p) |       K free         M2       M4 |      K frame   M2       M4 |  frame err
+--------------------------------------------------------------------------------------
+    (6,4) |     5.016639   1.10e-03    6.241 |     5.016667    0    6.300 |   1.92e-02
+    (8,5) |     7.439235   5.15e-04    8.248 |     7.439263   -0    8.273 |   1.27e-02
+   (18,6) |    34.400103   2.93e-03    5.947 |    34.400245   -0    6.071 |   1.65e-02
+
+best tight frame has strictly larger energy in every case: True
+The unconstrained optimum accepts a small M2 penalty for a larger M4
+saving, so it is not in general an exact tight frame.
+
+wrote C:\Users\xh9\OneDrive - Georgia Institute of Technology\Desktop\claude\sherry ni\certified-designs\results\tightframe_table.csv

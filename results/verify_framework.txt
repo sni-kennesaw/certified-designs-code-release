@@ -1,0 +1,16 @@
+[PASS] quadrature reproduces the closed-form Gegenbauer coefficients of Phi   max abs error 3.76e-12
+[PASS] all Gegenbauer coefficients of Phi are nonnegative (Schoenberg)   min coefficient -1.45e-15
+[PASS] general identity equals the Phi identity on five designs   max abs difference 2.22e-16
+[PASS] general i.i.d. baseline equals the closed form   max abs difference 3.47e-17
+[PASS] simulated variance matches the identity (p=6, n=6)   sim 0.00778 +/- 0.00005, theory 0.00795
+[PASS] tight frames give exactly zero variance for the sliced-W2 kernel   max |Var| 6.94e-18
+[PASS] the exact polynomial certificate is attained by tight frames   max gap 2.18e-14
+[PASS] orthonormal set has strength 3
+[PASS] equispaced lines at p=2, n=8 have strength 15
+[PASS] i.i.d. relative RMSE formula sqrt(2(p-1)/((p+2)n))   max relative deviation 0.009
+[PASS] SW_1 estimator variance matches the Phi identity (p=3)   ratio 1.062
+[PASS] SW_1 estimator variance matches the Phi identity (p=10)   ratio 1.026
+[PASS] W_1 of a sample against its own translate equals the shift
+[PASS] centred and uncentred variance agree when the kernel is exact   max abs difference 1.39e-18
+
+14/14 checks passed

@@ -1,0 +1,25 @@
+
+two-sample test:  p = 20, m = 250 per group
+       n    sd total   sd design  sd sampling  design share   realised norm theory
+      10  1.6909e-02  1.1508e-02   1.2388e-02        46.3%       1.50       1.72
+      20  1.1602e-02  5.2178e-03   1.0362e-02        20.2%       3.57       8.43
+      40  9.9678e-03  3.5729e-03   9.3055e-03        12.8%       3.63       9.03
+      80  1.1060e-02  2.3635e-03   1.0805e-02         4.6%       4.20      10.17
+
+queue validation:  p = 10, m = 200 per group
+       n    sd total   sd design  sd sampling  design share   realised norm theory
+      10  7.9595e-02  1.7636e-02   7.7616e-02         4.9%      17.17       8.81
+      20  8.4480e-02  1.1423e-02   8.3705e-02         1.8%      22.61      10.40
+      40  7.9239e-02  6.7743e-03   7.8948e-02         0.7%      31.63      14.34
+      80  8.7047e-02  3.2089e-03   8.6988e-02         0.1%      71.27      25.58
+
+wrote results/decomposition.csv
+
+Reading. 'realised' is the variance ratio the *statistic* actually
+inherits; 'norm theory' is the ratio for the surrogate norm.  They
+differ because the statistic is a signed combination of norms whose
+own kernel depends on the data, so which harmonics carry the signal
+-- and therefore how much a low-degree-optimal design helps -- is a
+property of the alternative.  'design share' then converts a variance
+ratio into a power difference: when it is small, even a large ratio
+moves the total variance little.

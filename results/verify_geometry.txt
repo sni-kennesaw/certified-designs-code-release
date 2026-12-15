@@ -1,0 +1,21 @@
+
+== Theorem 'p = 2, all n':  Vmax = csc(pi/2n), Vmin = cot(pi/2n)
+[PASS] p=2 closed form for n = 1..24  -- max abs err 3.55e-15
+
+== Theorem 'universal bound':  rho(U) <= cos(pi/2n) in every dimension
+[PASS] no random design exceeds cos(pi/2n)  -- worst excess 0.00e+00
+[PASS] equispaced p=2 attains it  -- max dev 3.33e-16
+
+== Theorem 'simplex frame':  closed forms for Vmin, Vmax, rho at n = p+1
+[PASS] simplex closed forms and Gram = -1/p, p = 2..8  -- max abs err 8.88e-16
+
+== Proposition 'corrected MSE at p = 2':  Theta(n^-4), not Theta(n^-2)
+[PASS] closed form matches direct integration  -- max rel err 2.90e-07
+[PASS] minimax constant: n^4 * MSE -> 7 pi^4 / 3840  -- 0.177603 vs 0.177569
+[PASS] unbiased constant: n^4 * MSE -> pi^4 / 720  -- 0.13530593 vs 0.13529040
+[PASS] and its n^-6 correction is zeta(6)/16  -- 0.06358968 vs 0.06358394
+
+== Polynomial-time bracket for Vmax
+[PASS] bracket contains the exact value  -- (p=3,n=8): 5.2203 <= 5.2203 <= 5.2315; (p=4,n=10): 6.1046 <= 6.1046 <= 6.1343; (p=5,n=12): 6.9424 <= 6.9424 <= 6.9424
+
+ALL CLAIMS VERIFIED

@@ -1,0 +1,70 @@
+
+== Claim A.  lambda_k closed form == quadrature, and lambda_2 = kappa_p/(p+1)
+[PASS] lambda_k closed form vs numerical quadrature  -- max err 1.20e-11
+[PASS] lambda_2 = kappa_p/(p+1)  -- max err 4.16e-17
+
+== Claim B.  Phi is positive definite: Phi = sum_k phi_k P_k with phi_k = d_k lambda_k^2 >= 0
+[PASS] sum_k phi_k P_k(t) = Phi(t) pointwise  -- max err 2.67e-11
+[PASS] Parseval sum_k phi_k = 1/p  -- max rel err 5.34e-10
+[PASS] phi_k >= 0 for all k (Phi positive definite)  -- min phi_k 5.27e-10
+[PASS] phi_0 = kappa_p^2
+
+== Claim C.  Absolute monotonicity: Phi(r) = (2/(pi p))[1 + sum_m e_m r^{2m}], e_m > 0
+[PASS] e_m > 0 for m = 1..4000  -- min 1.39e-10
+[PASS] Taylor series in r^2 reproduces Phi  -- max err 1.18e-07
+[PASS] sum_m e_m = pi/2 - 1  (i.e. Phi(1) = 1/p)  -- 0.57079596 vs 0.57079633
+
+== Claim D.  Harmonic decomposition K(U) = n^2 kappa_p^2 - n/p + sum_{k>=2} phi_k M_k
+[PASS] K(U) matches its harmonic decomposition  -- max err 1.32e-10
+[PASS] M_k >= 0 for every k  -- min M_k 6.66e-02
+[PASS] tight frame => M_2 = 0  -- M_2 = 0.00e+00
+
+== Claim E.  DY bound is valid: K(U) >= bound for random and designed U
+[PASS] no design falls below the certified bound  -- worst violation 0.00e+00
+
+== Claim F.  Orthonormal (n = p) and simplex (n = p+1) are certified optimal
+[PASS] ETF and Hermite certificates are tight at n = p and n = p+1  -- max rel gap 3.85e-16
+
+== Claim G.  Real ETFs are global minimisers (icosahedron and Paley)
+[PASS] real ETFs attain the DY bound (Theorem: ETF => optimal)  -- max rel gap 2.53e-16
+[PASS] Algorithm 1 recovers the (6,3) ETF and is certified optimal  -- |t| spread 1.9e-11, K gap -1.78e-15
+
+== Claim H.  p = 2 equispaced lines are certified optimal for every n tested
+[PASS] equispaced 2-D design attains the DY bound, n = 2..128  -- max rel gap 4.12e-16
+
+== Claim I.  Orthonormal sets are optimal for every n <= p
+[PASS] K = 2n(n-1)/(pi p) attained by orthonormal sets, n <= p  -- max rel gap 3.49e-16
+[PASS] no design beats the n <= p bound  -- worst violation 0.00e+00
+
+== Claim J.  Efficiency at n = p tends to (pi-2)/(pi-3) = 8.0625
+[PASS] gain converges to (pi-2)/(pi-3) from above  -- p=1e4 gives 8.063220 vs limit 8.062513
+[PASS] gain matches lim*(1 + 0.8894/p) to first order  -- max dev 3.96e-04
+[PASS] gain is monotone decreasing in p at n = p  -- 8.1346 > 8.0697 > 8.0632
+
+== Claim K.  At (n, p) = (6, 4) no energy minimizer is a tight frame
+[PASS] library (6,4) lies below every tight frame by far more than rounding  -- K = 5.0166394828, tight-frame minimum 5.0166672609, gap 2.78e-05
+[PASS] numerical best tight frame attains the closed-form minimum  -- 5.016667260902 vs 5.016667260902
+
+== Certified optimality gaps for Algorithm 1
+  p    n        K(alg)      DY bound    rel gap         Var   Var lower   ratio  cert
+  2    8     21.939086     21.939086   0.00e+00  3.3274e-05  3.3274e-05   1.000  YES
+  2   16     95.753107     95.753107   0.00e+00  2.0682e-06  2.0682e-06   1.000  YES
+  2   64   1628.046287   1628.046115   1.06e-07  8.5911e-09  0.0000e+00     inf  no
+  3    4      2.689306      2.689306   0.00e+00  5.6598e-03  5.6598e-03   1.000  YES
+  3    5      4.606116      4.603053   6.65e-04  3.6453e-03  3.1551e-03   1.155  no
+  3    6      7.014128      7.014128   0.00e+00  1.5698e-03  1.5698e-03   1.000  YES
+  3    8     13.348525     13.346440   1.56e-04  9.4950e-04  8.1919e-04   1.159  no
+  3   16     58.674801     58.674713   1.51e-06  1.2710e-04  1.2572e-04   1.011  no
+  3   64   1002.671014   1002.670402   6.10e-07  4.2450e-06  3.6477e-06   1.164  no
+  4    6      5.016640      5.015432   2.41e-04  4.9478e-03  4.7616e-03   1.039  no
+  5   10     12.101877     12.101877  -2.94e-16  2.8002e-03  2.8002e-03   1.000  YES
+  5   64    563.244176    563.240002   7.41e-06  7.6695e-05  6.9449e-05   1.104  no
+ 10   64    267.798044    267.791267   2.53e-05  3.3468e-04  3.0996e-04   1.080  no
+ 20   64    130.592632    130.590022   2.00e-05  8.5064e-04  8.3111e-04   1.023  no
+ 50   64     51.451207     51.451137   1.36e-06  1.0482e-03  1.0469e-03   1.001  no
+[PASS] semidefinite relaxation bound is below the DY bound at every size  -- SDP rel gap 0.002 to 0.212
+[PASS] semidefinite relaxation gives a vacuous variance bound at every size  -- max implied variance bound -1.12e-03
+[PASS] a grid MIP matching the DY gap at (5, 3) needs > 3e7 candidate lines  -- delta = 2.30e-04 rad, M >= 3.79e+07
+[PASS] library entries are at least as good as the runs tabulated above  -- 9 shared entries
+
+56 lines. ALL CHECKS PASSED

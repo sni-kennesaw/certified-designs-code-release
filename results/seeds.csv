@@ -1,0 +1,51 @@
+file,line,kind,seed,context
+scripts/experiment_decomposition.py,111,generator,default_rng(4242 + n),rng = np.random.default_rng(4242 + n)
+scripts/experiment_power.py,58,constant,RNG_SEED = 20260806,RNG_SEED = 20260806
+scripts/experiment_power.py,86,generator (forwards a seed named above),default_rng(seed),rng = np.random.default_rng(seed)
+scripts/experiment_ratio.py,40,argument,seed=0,"U = energy_minimising(p, n, n_restarts=3, n_iter=2500 if n <= 128 else 1200, seed=0)"
+scripts/experiment_realdata.py,69,constant,SEED = 20261214,SEED = 20261214
+scripts/experiment_realdata.py,113,generator,default_rng(SEED + int(1000 * pi),rng = np.random.default_rng(SEED + int(1000 * pi))   # common data
+scripts/experiment_realdata.py,143,generator,default_rng(SEED + 7),rng = np.random.default_rng(SEED + 7)
+scripts/experiment_realdata.py,191,generator,"default_rng(SEED + 100 * n + (stat == ""sw2"")","rng = np.random.default_rng(SEED + 100 * n + (stat == ""sw2"")"
+scripts/experiment_sliced.py,77,argument,seed=0,"return repeated_orthonormal(p, n // p, seed=0)"
+scripts/experiment_sliced.py,87,generator,default_rng(11),rng = np.random.default_rng(11)
+scripts/experiment_sliced.py,120,generator,default_rng(3),rng = np.random.default_rng(3)
+scripts/experiment_sliced.py,184,generator,default_rng(p),rng = np.random.default_rng(p)
+scripts/experiment_sliced.py,193,argument,seed=7,"T, se_T = sw2_gaussian_reference(delta, S1, S2, n_mc=4_000_000, seed=7)"
+scripts/experiment_sliced.py,194,argument,seed=5,"rs, Kv, se = kernel_from_integrand(h, p, n_rot=1_500_000, n_grid=129, seed=5)"
+scripts/experiment_sliced.py,203,generator,default_rng(1000 + n),"vd, sd = simulate_variance(h, U, N_SIM, np.random.default_rng(1000 + n))"
+scripts/experiment_sliced.py,205,argument,seed=13,"h, iid_uniform(p, n, seed=13), N_SIM, np.random.default_rng(2000 + n))"
+scripts/experiment_sliced.py,205,generator,default_rng(2000 + n),"h, iid_uniform(p, n, seed=13), N_SIM, np.random.default_rng(2000 + n))"
+scripts/experiment_sliced.py,211,generator,default_rng(3000 + s),"N_SIM // 40, np.random.default_rng(3000 + s))"
+scripts/experiment_sliced.py,247,generator,default_rng(p),rng = np.random.default_rng(p)                  # the instance of part C
+scripts/experiment_sliced.py,251,generator,default_rng(99),r = np.random.default_rng(99)
+scripts/experiment_tightframe.py,32,constant,SEED = 0,SEED = 0
+scripts/experiment_tightframe.py,60,generator (forwards a seed named above),default_rng(seed),rng = np.random.default_rng(seed)
+scripts/experiment_timing.py,26,constant,SEED = 0,SEED = 0
+scripts/experiment_timing.py,65,generator (forwards a seed named above),default_rng(SEED),rng = np.random.default_rng(SEED)
+scripts/experiment_validation.py,59,constant,SEED = 20260806,SEED = 20260806
+scripts/experiment_validation.py,105,generator,default_rng(SEED + int(1000 * eps),rng = np.random.default_rng(SEED + int(1000 * eps))
+scripts/experiment_validation.py,145,generator (forwards a seed named above),default_rng(SEED),rng = np.random.default_rng(SEED)
+scripts/experiment_variance.py,44,argument,seed=17,"U = energy_minimising(p, n, n_restarts=4, n_iter=2500, seed=17)"
+scripts/experiment_variance.py,48,argument,seed=3,"v_tf = (randomized_variance(repeated_orthonormal(p, n // p, seed=3))"
+scripts/verify_certificate.py,101,generator,default_rng(0),rng = np.random.default_rng(0)
+scripts/verify_certificate.py,123,argument,seed=1,"U = energy_minimising(p, n, n_restarts=6, n_iter=3000, seed=1)"
+scripts/verify_certificate.py,183,argument,seed=2,"U = energy_minimising(3, 6, n_restarts=10, n_iter=6000, seed=2)"
+scripts/verify_certificate.py,219,generator,default_rng(11),rng2 = np.random.default_rng(11)
+scripts/verify_certificate.py,282,argument,seed=0,"U = energy_minimising(p, n, n_restarts=6, n_iter=3000, seed=0)"
+scripts/verify_framework.py,76,argument,seed=2,"(6, 10, iid_uniform(6, 10, seed=2))]:"
+scripts/verify_framework.py,96,generator,default_rng(0),rng = np.random.default_rng(0)
+scripts/verify_framework.py,116,argument,seed=0,"U = orthonormal(p) if n == p else repeated_orthonormal(p, n // p, seed=0)"
+scripts/verify_framework.py,134,generator,default_rng(1),rng = np.random.default_rng(1)
+scripts/verify_framework.py,153,generator,default_rng(4),rng = np.random.default_rng(4)
+scripts/verify_framework.py,180,argument,seed=0,"U = repeated_orthonormal(p, n // p, seed=0) if n % p == 0 else orthonormal(p)"
+scripts/verify_geometry.py,53,generator,default_rng(7),rng = np.random.default_rng(7)
+scripts/verify_geometry.py,116,generator,default_rng(p * n),"U = np.random.default_rng(p * n).normal(size=(p, n))"
+projdesign/core.py,202,generator,default_rng(0),rng = np.random.default_rng(0)
+projdesign/designs.py,34,generator (forwards a seed named above),default_rng(seed),rng = np.random.default_rng(seed)
+projdesign/designs.py,52,generator (forwards a seed named above),default_rng(seed),rng = np.random.default_rng(seed)
+projdesign/designs.py,62,generator (forwards a seed named above),default_rng(seed),rng = np.random.default_rng(seed)
+projdesign/designs.py,84,generator (forwards a seed named above),default_rng(seed),rng = np.random.default_rng(seed)
+projdesign/framework.py,186,generator (forwards a seed named above),default_rng(seed),rng = np.random.default_rng(seed)
+projdesign/library.py,88,argument,seed=0,"out[""repeated-orthonormal""] = repeated_orthonormal(p, n // p, seed=0)"
+projdesign/sliced.py,148,generator (forwards a seed named above),default_rng(seed),rng = np.random.default_rng(seed)

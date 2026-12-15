@@ -1,0 +1,2 @@
+p,m_per_group,c,alpha,n_perm,n_rep,exact_power,exact_size,design_saturation,size_min,size_max,n_design_95,n_iid_95,direction_ratio_95,power_design_at_n_eq_p,n_iid_matching_design_at_p,direction_ratio_matched,variance_ratio_norm_at_n_eq_p
+20,250,0.64765625,0.05,199,500,0.794,0.054,0.75,0.02,0.054,nan,nan,nan,0.67,66.61509163594765,3.3307545817973825,8.430197840750864

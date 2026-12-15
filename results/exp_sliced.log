@@ -1,0 +1,48 @@
+A. sliced W_1, translation family: does the Phi identity predict the variance of the estimator on samples?
+      p    n   simulated Var    identity Var    ratio
+      3    3       2.821e-03       2.582e-03    1.093
+     10   10       3.784e-04       3.753e-04    1.008
+
+B. sliced W_2, translation family: tight frames give zero variance
+      p    n       design         Var    rel RMSE  strength   cert gap
+      3    3  tight frame    0.00e+00    3.35e-16         3    2.2e-14
+      3    3  Phi-library    0.00e+00    3.39e-16         3    2.2e-14
+      3    3       i.i.d.    2.96e-02    5.22e-01
+      3    6  tight frame    0.00e+00    3.54e-16         3    8.7e-14
+      3    6  Phi-library    0.00e+00    2.23e-15         5    8.7e-14
+      3    6       i.i.d.    1.48e-02    3.66e-01
+      5    5  tight frame   -6.94e-18    3.58e-16         3   -2.2e-16
+      5    5  Phi-library   -6.94e-18    3.66e-16         3   -2.2e-16
+      5    5       i.i.d.    9.14e-03    4.72e-01
+      5   10  tight frame   -6.94e-18    4.02e-16         3   -8.9e-16
+      5   10  Phi-library    0.00e+00    1.37e-15         3    0.0e+00
+      5   10       i.i.d.    4.57e-03    3.40e-01
+     10   10  tight frame   -3.47e-18    3.60e-16         3   -3.3e-16
+     10   10  Phi-library   -3.47e-18    3.62e-16         3   -3.3e-16
+     10   10       i.i.d.    1.50e-03    3.83e-01
+     10   20  tight frame   -1.73e-18    3.85e-16         3   -8.9e-16
+     10   20  Phi-library    6.03e-09    7.91e-04         1    2.4e-06
+     10   20       i.i.d.    7.50e-04    2.77e-01
+     20   20  tight frame    0.00e+00    3.49e-16         3    0.0e+00
+     20   20  Phi-library    0.00e+00    3.48e-16         3    0.0e+00
+     20   20       i.i.d.    2.16e-04    2.91e-01
+     20   40  tight frame   -4.34e-19    3.75e-16         3   -4.4e-16
+     20   40  Phi-library    4.02e-10    4.03e-04         1    6.4e-07
+     20   40       i.i.d.    1.08e-04    2.08e-01
+     50   50  tight frame    0.00e+00    3.01e-16         3    0.0e+00
+     50   50  Phi-library    0.00e+00    2.95e-16         3    0.0e+00
+     50   50       i.i.d.    1.51e-05    1.95e-01
+     50  100  tight frame    0.00e+00    3.32e-16         3    0.0e+00
+     50  100  Phi-library    1.39e-11    1.86e-04         1    1.4e-07
+     50  100       i.i.d.    7.54e-06    1.34e-01
+
+C. sliced W_2, unequal covariances: simulated variance, and a 3-sigma certificate on the centred kernel
+      p    n   Var design      Var iid     gain    +/-   gain UB  valid
+      5    5     7.25e-06     6.40e-03   883.07  46.78       inf    yes
+      5   10     1.65e-06     3.24e-03  1968.66 114.07       inf    yes
+     10   10     7.90e-06     4.32e-04    54.68   2.12       inf    yes
+     10   20     2.97e-06     2.04e-04    68.72   2.69       inf    yes
+     20   20     2.35e-06     2.14e-04    91.08   1.73       inf    yes
+     20   40     1.04e-06     1.05e-04   101.59   2.04       inf    yes
+
+wrote results/sliced_translation.csv, results/sliced_general.csv

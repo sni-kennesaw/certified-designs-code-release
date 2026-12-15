@@ -1,0 +1,101 @@
+[  1/99] p=  2 n=  2 descent                rel_gap=-1.74e-16 var_ratio=1.0000 gain=12.24 OPTIMAL
+[  2/99] p=  2 n=  3 simplex                rel_gap=2.06e-16 var_ratio=1.0000 gain=44.23 OPTIMAL
+[  3/99] p=  2 n=  4 equispaced             rel_gap=-1.98e-16 var_ratio=1.0000 gain=107.33 OPTIMAL
+[  4/99] p=  2 n=  6 equispaced             rel_gap=0.00e+00 var_ratio=1.0000 gain=368.26 OPTIMAL
+[  5/99] p=  2 n=  8 descent                rel_gap=0.00e+00 var_ratio=1.0000 gain=877.94 OPTIMAL
+[  6/99] p=  2 n= 16 equispaced             rel_gap=-1.48e-16 var_ratio=1.0000 gain=7062.44 OPTIMAL
+[  7/99] p=  2 n= 32 equispaced             rel_gap=0.00e+00 var_ratio=1.0000 gain=56577.44 OPTIMAL
+[  8/99] p=  2 n= 64 equispaced             rel_gap=-1.40e-16 var_ratio=1.0000 gain=452775.42 OPTIMAL
+[  9/99] p=  3 n=  3 orthonormal            rel_gap=0.00e+00 var_ratio=1.0000 gain=10.76 OPTIMAL
+[ 10/99] p=  3 n=  4 simplex                rel_gap=3.30e-16 var_ratio=1.0000 gain=14.72 OPTIMAL
+[ 11/99] p=  3 n=  6 repeated-orthonormal+descent rel_gap=0.00e+00 var_ratio=1.0000 gain=35.39 OPTIMAL
+[ 12/99] p=  3 n=  8 descent                rel_gap=1.57e-04 var_ratio=1.1598 gain=43.86 
+[ 13/99] p=  3 n=  9 repeated-orthonormal+descent rel_gap=6.62e-05 var_ratio=1.0950 gain=56.91 
+[ 14/99] p=  3 n= 12 descent                rel_gap=1.74e-05 var_ratio=1.0567 gain=96.26 
+[ 15/99] p=  3 n= 16 descent                rel_gap=1.51e-06 var_ratio=1.0110 gain=163.90 
+[ 16/99] p=  3 n= 32 descent                rel_gap=1.28e-06 var_ratio=1.0566 gain=454.70 
+[ 17/99] p=  3 n= 64 descent                rel_gap=7.92e-07 var_ratio=1.2124 gain=1176.37 
+[ 18/99] p=  4 n=  4 orthonormal            rel_gap=0.00e+00 var_ratio=1.0000 gain=10.04 OPTIMAL
+[ 19/99] p=  4 n=  5 descent                rel_gap=-1.35e-16 var_ratio=1.0000 gain=11.67 OPTIMAL
+[ 20/99] p=  4 n=  6 descent                rel_gap=2.41e-04 var_ratio=1.0391 gain=13.07 
+[ 21/99] p=  4 n=  8 descent                rel_gap=2.79e-04 var_ratio=1.0916 gain=17.58 
+[ 22/99] p=  4 n= 12 descent                rel_gap=3.56e-07 var_ratio=1.0004 gain=36.06 
+[ 23/99] p=  4 n= 16 descent                rel_gap=4.46e-05 var_ratio=1.0799 gain=43.98 
+[ 24/99] p=  4 n= 32 descent                rel_gap=9.97e-06 var_ratio=1.0839 gain=98.39 
+[ 25/99] p=  4 n= 64 descent                rel_gap=3.55e-06 var_ratio=1.1325 gain=204.03 
+[ 26/99] p=  5 n=  5 orthonormal            rel_gap=0.00e+00 var_ratio=1.0000 gain=9.62 OPTIMAL
+[ 27/99] p=  5 n=  6 descent                rel_gap=0.00e+00 var_ratio=1.0000 gain=10.52 OPTIMAL
+[ 28/99] p=  5 n=  8 descent                rel_gap=1.71e-04 var_ratio=1.0336 gain=12.11 
+[ 29/99] p=  5 n= 10 descent                rel_gap=-1.47e-16 var_ratio=1.0000 gain=15.08 OPTIMAL
+[ 30/99] p=  5 n= 15 descent                rel_gap=8.79e-05 var_ratio=1.0812 gain=26.54 
+[ 31/99] p=  5 n= 16 descent                rel_gap=7.60e-06 var_ratio=1.0078 gain=29.54 
+[ 32/99] p=  5 n= 20 descent                rel_gap=1.98e-05 var_ratio=1.0299 gain=33.25 
+[ 33/99] p=  5 n= 32 descent                rel_gap=2.48e-05 var_ratio=1.0936 gain=47.57 
+[ 34/99] p=  5 n= 64 descent                rel_gap=7.93e-06 var_ratio=1.1115 gain=85.36 
+[ 35/99] p=  6 n=  6 orthonormal            rel_gap=1.40e-16 var_ratio=1.0000 gain=9.35 OPTIMAL
+[ 36/99] p=  6 n=  7 simplex                rel_gap=0.00e+00 var_ratio=1.0000 gain=9.92 OPTIMAL
+[ 37/99] p=  6 n=  8 descent                rel_gap=5.32e-05 var_ratio=1.0083 gain=10.41 
+[ 38/99] p=  6 n=  9 descent                rel_gap=9.95e-05 var_ratio=1.0188 gain=10.89 
+[ 39/99] p=  6 n= 12 descent                rel_gap=3.50e-05 var_ratio=1.0110 gain=13.05 
+[ 40/99] p=  6 n= 16 descent                rel_gap=2.23e-11 var_ratio=1.0000 gain=17.20 OPTIMAL
+[ 41/99] p=  6 n= 18 repeated-orthonormal+descent rel_gap=9.34e-05 var_ratio=1.0701 gain=18.85 
+[ 42/99] p=  6 n= 24 descent                rel_gap=7.49e-06 var_ratio=1.0109 gain=28.50 
+[ 43/99] p=  6 n= 32 descent                rel_gap=1.83e-05 var_ratio=1.0420 gain=32.22 
+[ 44/99] p=  6 n= 64 descent                rel_gap=1.51e-05 var_ratio=1.1268 gain=53.25 
+[ 45/99] p=  8 n=  8 orthonormal            rel_gap=-1.99e-16 var_ratio=1.0000 gain=9.01 OPTIMAL
+[ 46/99] p=  8 n=  9 simplex                rel_gap=-3.08e-16 var_ratio=1.0000 gain=9.30 OPTIMAL
+[ 47/99] p=  8 n= 12 descent                rel_gap=3.48e-05 var_ratio=1.0079 gain=10.08 
+[ 48/99] p=  8 n= 16 descent                rel_gap=2.44e-05 var_ratio=1.0085 gain=11.30 
+[ 49/99] p=  8 n= 24 descent                rel_gap=7.18e-05 var_ratio=1.0500 gain=14.00 
+[ 50/99] p=  8 n= 32 descent                rel_gap=7.46e-05 var_ratio=1.0975 gain=18.55 
+[ 51/99] p=  8 n= 64 descent                rel_gap=1.34e-05 var_ratio=1.0548 gain=29.60 
+[ 52/99] p= 10 n= 10 orthonormal            rel_gap=-1.55e-16 var_ratio=1.0000 gain=8.81 OPTIMAL
+[ 53/99] p= 10 n= 11 descent                rel_gap=-3.79e-16 var_ratio=1.0000 gain=8.99 OPTIMAL
+[ 54/99] p= 10 n= 15 descent                rel_gap=1.47e-05 var_ratio=1.0039 gain=9.62 
+[ 55/99] p= 10 n= 16 descent                rel_gap=2.54e-05 var_ratio=1.0074 gain=9.76 
+[ 56/99] p= 10 n= 20 descent                rel_gap=3.21e-05 var_ratio=1.0127 gain=10.40 
+[ 57/99] p= 10 n= 30 descent                rel_gap=5.36e-05 var_ratio=1.0391 gain=12.16 
+[ 58/99] p= 10 n= 32 descent                rel_gap=5.49e-05 var_ratio=1.0446 gain=12.58 
+[ 59/99] p= 10 n= 40 descent                rel_gap=7.32e-05 var_ratio=1.0892 gain=14.34 
+[ 60/99] p= 10 n= 64 descent                rel_gap=3.13e-05 var_ratio=1.0987 gain=22.67 
+[ 61/99] p= 12 n= 12 orthonormal            rel_gap=-2.54e-16 var_ratio=1.0000 gain=8.68 OPTIMAL
+[ 62/99] p= 12 n= 13 simplex                rel_gap=-2.14e-16 var_ratio=1.0000 gain=8.80 OPTIMAL
+[ 63/99] p= 12 n= 16 descent                rel_gap=1.67e-05 var_ratio=1.0044 gain=9.10 
+[ 64/99] p= 12 n= 18 descent                rel_gap=1.95e-05 var_ratio=1.0060 gain=9.30 
+[ 65/99] p= 12 n= 24 descent                rel_gap=2.44e-05 var_ratio=1.0109 gain=9.92 
+[ 66/99] p= 12 n= 32 descent                rel_gap=3.69e-05 var_ratio=1.0245 gain=10.74 
+[ 67/99] p= 12 n= 36 descent                rel_gap=4.23e-05 var_ratio=1.0333 gain=11.18 
+[ 68/99] p= 12 n= 48 descent                rel_gap=5.50e-05 var_ratio=1.0683 gain=12.66 
+[ 69/99] p= 12 n= 64 descent                rel_gap=6.97e-05 var_ratio=1.1497 gain=15.15 
+[ 70/99] p= 16 n= 16 orthonormal            rel_gap=-1.86e-16 var_ratio=1.0000 gain=8.52 OPTIMAL
+[ 71/99] p= 16 n= 17 simplex                rel_gap=-1.64e-16 var_ratio=1.0000 gain=8.59 OPTIMAL
+[ 72/99] p= 16 n= 24 descent                rel_gap=1.56e-05 var_ratio=1.0061 gain=8.94 
+[ 73/99] p= 16 n= 32 descent                rel_gap=2.22e-05 var_ratio=1.0122 gain=9.34 
+[ 74/99] p= 16 n= 48 descent                rel_gap=3.02e-05 var_ratio=1.0281 gain=10.14 
+[ 75/99] p= 16 n= 64 descent                rel_gap=3.87e-05 var_ratio=1.0536 gain=10.98 
+[ 76/99] p= 20 n= 20 orthonormal            rel_gap=1.47e-16 var_ratio=1.0000 gain=8.43 OPTIMAL
+[ 77/99] p= 20 n= 21 simplex                rel_gap=-2.65e-16 var_ratio=1.0000 gain=8.47 OPTIMAL
+[ 78/99] p= 20 n= 30 descent                rel_gap=1.14e-05 var_ratio=1.0054 gain=8.75 
+[ 79/99] p= 20 n= 40 descent                rel_gap=1.78e-05 var_ratio=1.0118 gain=9.03 
+[ 80/99] p= 20 n= 60 descent                rel_gap=2.43e-05 var_ratio=1.0263 gain=9.60 
+[ 81/99] p= 20 n= 80 descent                rel_gap=2.97e-05 var_ratio=1.0466 gain=10.17 
+[ 82/99] p= 25 n= 25 orthonormal            rel_gap=0.00e+00 var_ratio=1.0000 gain=8.36 OPTIMAL
+[ 83/99] p= 25 n= 26 simplex                rel_gap=-2.14e-16 var_ratio=1.0000 gain=8.38 OPTIMAL
+[ 84/99] p= 25 n= 38 descent                rel_gap=8.83e-06 var_ratio=1.0052 gain=8.60 
+[ 85/99] p= 25 n= 50 descent                rel_gap=1.38e-05 var_ratio=1.0110 gain=8.80 
+[ 86/99] p= 25 n= 75 descent                rel_gap=1.93e-05 var_ratio=1.0248 gain=9.20 
+[ 87/99] p= 25 n=100 descent                rel_gap=2.30e-05 var_ratio=1.0421 gain=9.60 
+[ 88/99] p= 32 n= 32 orthonormal            rel_gap=-1.80e-16 var_ratio=1.0000 gain=8.29 OPTIMAL
+[ 89/99] p= 32 n= 33 simplex                rel_gap=0.00e+00 var_ratio=1.0000 gain=8.31 OPTIMAL
+[ 90/99] p= 32 n= 48 descent                rel_gap=5.89e-06 var_ratio=1.0043 gain=8.47 
+[ 91/99] p= 32 n= 64 descent                rel_gap=1.05e-05 var_ratio=1.0105 gain=8.61 
+[ 92/99] p= 32 n= 96 descent                rel_gap=1.48e-05 var_ratio=1.0233 gain=8.89 
+[ 93/99] p= 32 n=128 descent                rel_gap=1.75e-05 var_ratio=1.0385 gain=9.15 
+[ 94/99] p= 50 n= 50 orthonormal            rel_gap=0.00e+00 var_ratio=1.0000 gain=8.21 OPTIMAL
+[ 95/99] p= 50 n= 51 simplex                rel_gap=2.19e-16 var_ratio=1.0000 gain=8.21 OPTIMAL
+[ 96/99] p= 50 n= 75 descent                rel_gap=2.94e-06 var_ratio=1.0032 gain=8.31 
+[ 97/99] p= 50 n=100 descent                rel_gap=5.99e-06 var_ratio=1.0090 gain=8.39 
+[ 98/99] p= 50 n=150 descent                rel_gap=8.75e-06 var_ratio=1.0203 gain=8.52 
+[ 99/99] p= 50 n=200 descent                rel_gap=1.03e-05 var_ratio=1.0328 gain=8.65 
+
+99 entries, 35 certified globally optimal, worst certified variance ratio 1.2124, 14.5 min
