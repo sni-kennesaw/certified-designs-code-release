@@ -3,7 +3,7 @@
 Software and data for the paper
 
 > *Certified Optimal Designs for Randomized
-> Projection Estimators.* Submitted to the *Journal of Computational and Graphical Statistics*, 2026.
+> Projection Estimators.* Submitted for publication, 2026.
 
 This repository contains the method, the library of certified designs, and one
 seeded script for every table and figure in the paper and its online
@@ -124,5 +124,4 @@ disagree.
 MIT; see `LICENSE`.
 
 ## Contact
-
 
