@@ -135,4 +135,4 @@ MIT; see `LICENSE`.
 
 ## Contact
 
-Sherry Ni (sni@kennesaw.edu) and Xiaoming Huo (huo@gatech.edu).
+
