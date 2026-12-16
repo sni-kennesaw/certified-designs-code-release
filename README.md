@@ -118,16 +118,6 @@ touching the designs and writes `results/recertify.csv`, old against new. `verif
 its own run of the algorithm, so the library and the paper's tables cannot
 disagree.
 
-## How to cite
-
-```bibtex
-@article{ni2026certified,
-  author  = {Ni, Sherry and Huo, Xiaoming},
-  title   = {Certified Optimal Designs for Randomized Projection Estimators},
-  journal = {Submitted to the Journal of Computational and Graphical Statistics},
-  year    = {2026}
-}
-```
 
 ## License
 
