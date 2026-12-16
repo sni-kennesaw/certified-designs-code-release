@@ -2,7 +2,7 @@
 
 Software and data for the paper
 
-> Sherry Ni and Xiaoming Huo. *Certified Optimal Designs for Randomized
+> *Certified Optimal Designs for Randomized
 > Projection Estimators.* Submitted to the *Journal of Computational and Graphical Statistics*, 2026.
 
 This repository contains the method, the library of certified designs, and one
